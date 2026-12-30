@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Toolbar action: square with the number of open tabs -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="48dp"
+    android:layout_height="?attr/actionBarSize"
+    android:background="?attr/selectableItemBackgroundBorderless"
+    android:clickable="true"
+    android:contentDescription="@string/tabs"
+    android:focusable="true">
+
+    <TextView
+        android:id="@+id/tab_count"
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_tab_counter"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:textColor="?attr/colorControlNormal"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+</FrameLayout>

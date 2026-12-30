@@ -1,0 +1,956 @@
+{
+  "schema": 1,
+  "categories": [
+    {
+      "id": "kupotholim",
+      "name": "קופות חולים",
+      "sites": [
+        {
+          "name": "כללית",
+          "url": "https://www.clalit.co.il/"
+        },
+        {
+          "name": "לאומית",
+          "url": "https://leumit.co.il/"
+        },
+        {
+          "name": "מאוחדת",
+          "url": "https://www.meuhedet.co.il/"
+        },
+        {
+          "name": "מכבי",
+          "url": "https://www.maccabi4u.co.il/",
+          "icon": "https://www.maccabi4u.co.il/Style/Images/SharedIcons/FAVICON-MACCABI.ico"
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "name": "בנקים",
+      "sites": [
+        {
+          "name": "לאומי",
+          "url": "https://www.leumi.co.il/",
+          "icon": "https://www.leumi.co.il/themes/custom/leumi/favicon.png"
+        },
+        {
+          "name": "בנק יהב",
+          "url": "https://www.bank-yahav.co.il/"
+        },
+        {
+          "name": "הבינלאומי",
+          "url": "https://www.fibi.co.il/",
+          "icon": "https://www.fibi.co.il/favicon.ico"
+        },
+        {
+          "name": "דיסקונט",
+          "url": "https://www.discountbank.co.il/",
+          "icon": "https://www.discountbank.co.il/apple-touch-icon.png"
+        },
+        {
+          "name": "בנק מסד",
+          "url": "https://www.bankmassad.co.il/",
+          "icon": "https://www.bankmassad.co.il/favicon.ico"
+        },
+        {
+          "name": "בנק הפועלים",
+          "url": "https://www.bankhapoalim.co.il/"
+        },
+        {
+          "name": "אוצר החייל",
+          "url": "https://www.bankotsar.co.il/",
+          "icon": "https://www.bankotsar.co.il/favicon.ico"
+        },
+        {
+          "name": "פאגי",
+          "url": "https://www.pagi.co.il/",
+          "icon": "https://www.pagi.co.il/favicon.ico"
+        },
+        {
+          "name": "בנק הדואר",
+          "url": "https://www.bankhadoar.co.il/"
+        },
+        {
+          "name": "מזרחי טפחות",
+          "url": "https://www.mizrahi-tefahot.co.il/",
+          "icon": "https://www.mizrahi-tefahot.co.il/Images/favicon.ico"
+        },
+        {
+          "name": "מרכנתיל",
+          "url": "https://www.mercantile.co.il/",
+          "icon": "https://www.mercantile.co.il/apple-touch-icon.png"
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "name": "תשלומים",
+      "sites": [
+        {
+          "name": "Cal.",
+          "url": "https://www.cal-online.co.il/"
+        },
+        {
+          "name": "MAX",
+          "url": "https://www.max.co.il/",
+          "icon": "https://www.max.co.il/favicon.ico"
+        },
+        {
+          "name": "פייבוקס",
+          "url": "https://www.payboxapp.com/"
+        }
+      ]
+    },
+    {
+      "id": "transportation",
+      "name": "תחבורה",
+      "sites": [
+        {
+          "name": "מוביט",
+          "url": "https://m.moovitapp.com/?skipSplash=true"
+        },
+        {
+          "name": "רכבת ישראל",
+          "url": "https://www.rail.co.il/"
+        },
+        {
+          "name": "אוטובוסים",
+          "url": "https://bus.gov.il/"
+        },
+        {
+          "name": "Waze",
+          "url": "https://www.waze.com/"
+        }
+      ]
+    },
+    {
+      "id": "gov",
+      "name": "אתרי ממשלה",
+      "sites": [
+        {
+          "name": "אתר המילואים",
+          "url": "https://www.miluim.idf.il/"
+        },
+        {
+          "name": "ביטוח לאומי",
+          "url": "https://ps.btl.gov.il/",
+          "icon": "https://ps.btl.gov.il/favicon.ico"
+        },
+        {
+          "name": "אזור אישי ממשלתי",
+          "url": "https://my.gov.il/landing/"
+        },
+        {
+          "name": "דוח 1",
+          "url": "https://one.prat.idf.il/login"
+        },
+        {
+          "name": "פיקוד העורף",
+          "url": "https://www.oref.org.il/heb"
+        }
+      ]
+    },
+    {
+      "id": "torani",
+      "name": "תורני",
+      "sites": [
+        {
+          "name": "בני דוד",
+          "url": "https://www.bneidavid.org/"
+        },
+        {
+          "name": "אתר ישיבה",
+          "url": "https://www.yeshiva.org.il/"
+        },
+        {
+          "name": "דירשו",
+          "url": "https://www.dirshu.co.il/"
+        },
+        {
+          "name": "תוכנית מחיל אל חיל",
+          "url": "https://machil-el-chayil.netlify.app/",
+          "icon": "https://machil-el-chayil.netlify.app/brand/apple-touch-icon.png?v=2"
+        },
+        {
+          "name": "הרב יוסף קלנר",
+          "url": "https://www.haravyosefkalner.com/"
+        },
+        {
+          "name": "הרב שטיינזלץ",
+          "url": "https://www.steinsaltz-center.org.il/"
+        },
+        {
+          "name": "ומלאה הארץ",
+          "url": "https://www.mhd.co.il/"
+        },
+        {
+          "name": "ערוץ מאיר",
+          "url": "https://meirtv.com/find-shiurim/"
+        },
+        {
+          "name": "ישיבת אלון מורה",
+          "url": "https://www.yelonmoreh.co.il/"
+        },
+        {
+          "name": "ישיבת כסא רחמים",
+          "url": "https://www.ykr.org.il/"
+        },
+        {
+          "name": "ישיבת שבי חברון",
+          "url": "https://shaveihevron.org/"
+        },
+        {
+          "name": "כושרות",
+          "url": "https://www.kosharot.co.il/"
+        },
+        {
+          "name": "כתר תימן",
+          "url": "https://nosachteiman.co.il/"
+        },
+        {
+          "name": "נצח ישראל",
+          "url": "https://net-sah.org/",
+          "icon": "https://net-sah.org/core/misc/favicon.ico"
+        },
+        {
+          "name": "חכמת רחמים",
+          "url": "https://www.yhr.org.il/"
+        },
+        {
+          "name": "פורטל הדף היומי",
+          "url": "https://daf-yomi.com/"
+        },
+        {
+          "name": "קול הלשון",
+          "url": "https://www.kolhalashon.com/",
+          "icon": "https://www.kolhalashon.com/favicon.ico"
+        },
+        {
+          "name": "מורשת מרן",
+          "url": "https://moreshet-maran.com/"
+        },
+        {
+          "name": "אתר הרב מרדכי אליהו",
+          "url": "https://harav.org/"
+        },
+        {
+          "name": "דרכי הוראה לרבנים",
+          "url": "https://darchei-horaah.org/"
+        },
+        {
+          "name": "ישיבת הר המור",
+          "url": "https://harhamor.co.il/"
+        },
+        {
+          "name": "ספריא",
+          "url": "https://www.sefaria.org.il/"
+        },
+        {
+          "name": "היברובוקס",
+          "url": "https://hebrewbooks.org/"
+        },
+        {
+          "name": "אבינרפדיה",
+          "url": "https://www.shlomo-aviner.net"
+        },
+        {
+          "name": "בית מדרש ראש פינה",
+          "url": "https://bmroshpina.co.il/"
+        },
+        {
+          "name": "המאיר לארץ",
+          "url": "https://hameir-laarets.org.il/"
+        },
+        {
+          "name": "ישיבת נווה (הרב נאמוברג)",
+          "url": "https://www.naveshiurim.co.il/",
+          "icon": "https://www.naveshiurim.co.il/assets/images/icon.webp"
+        },
+        {
+          "name": "ישיבה יוניברסיטי",
+          "url": "https://www.yutorah.org/"
+        },
+        {
+          "name": "ישיבת מעלה אדומים",
+          "url": "https://ybm.org.il/"
+        },
+        {
+          "name": "ישיבת רמת גן",
+          "url": "https://www.yrg.org.il/"
+        },
+        {
+          "name": "כי מציון",
+          "url": "https://www.kimizion.org/shiur"
+        },
+        {
+          "name": "מנחת אשר",
+          "url": "https://minchasasher.com/he/"
+        },
+        {
+          "name": "משנה - הפרק היומי",
+          "url": "https://www.mishna.org.il/"
+        },
+        {
+          "name": "עולמות",
+          "url": "https://olamot.net/"
+        },
+        {
+          "name": "עלון בית נאמן",
+          "url": "https://www.yhr.org.il/blog/categories/%D7%A2%D7%9C%D7%95%D7%9F-%D7%91%D7%99%D7%AA-%D7%A0%D7%90%D7%9E%D7%9F"
+        },
+        {
+          "name": "רוח ירושלמית",
+          "url": "https://www.yerushalayim.org.il/"
+        },
+        {
+          "name": "ויקישיבה",
+          "url": "https://www.yeshiva.org.il/wiki/index.php/%D7%A2%D7%9E%D7%95%D7%93_%D7%A8%D7%90%D7%A9%D7%99"
+        },
+        {
+          "name": "הרמב\"ם היומי",
+          "url": "https://yad14.co.il"
+        },
+        {
+          "name": "משניום",
+          "url": "https://mishna-yom.com"
+        },
+        {
+          "name": "מרכבה",
+          "url": "https://www.themercava.com"
+        },
+        {
+          "name": "אוצר החוכמה המקוון",
+          "url": "https://tablet.otzar.org"
+        },
+        {
+          "name": "ישיבת מעלות",
+          "url": "https://yesmalot.co.il/"
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "name": "קניות",
+      "sites": [
+        {
+          "name": "ספרי אור החיים",
+          "url": "https://www.sifreiorhachaim.co.il/"
+        },
+        {
+          "name": "ספרי חיים",
+          "url": "https://www.hbooks.co.il/"
+        },
+        {
+          "name": "אוצר הספרים",
+          "url": "https://www.sefer.org.il/"
+        },
+        {
+          "name": "משנת יוסף",
+          "url": "https://mishnatyosef.org/"
+        },
+        {
+          "name": "כיבוש עכשיו",
+          "url": "https://www.kibushnow.co.il/"
+        },
+        {
+          "name": "בית מדרש לספרים",
+          "url": "https://www.your-books.shop/"
+        },
+        {
+          "name": "יד2",
+          "url": "https://www.yad2.co.il/"
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "name": "מזג אוויר",
+      "sites": [
+        {
+          "name": "תחזית לכל הארץ",
+          "url": "https://weather.israelinfo.co.il/"
+        },
+        {
+          "name": "ירושמיים",
+          "url": "https://www.02ws.co.il/"
+        },
+        {
+          "name": "השירות המטאורולוגי",
+          "url": "https://ims.gov.il/"
+        }
+      ]
+    },
+    {
+      "id": "forums",
+      "name": "פורומים",
+      "sites": [
+        {
+          "name": "פורום מתמחים טופ",
+          "url": "https://mitmachim.top"
+        },
+        {
+          "name": "פורום תחומים",
+          "url": "https://tchumim.com"
+        },
+        {
+          "name": "פורום מקצב",
+          "url": "https://miktzav.com"
+        },
+        {
+          "name": "פורום פרוג",
+          "url": "https://www.prog.co.il"
+        },
+        {
+          "name": "פורום ימות המשיח (ניהול מערכות IVR)",
+          "url": "https://f2.freeivr.co.il/"
+        },
+        {
+          "name": "Jtech forum",
+          "url": "https://forums.jtechforums.org/"
+        },
+        {
+          "name": "רכבים זה לזה",
+          "url": "https://rechavimzelaze.ovh"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "name": "חדשות",
+      "news": true,
+      "sites": [
+        {
+          "name": "כל רגע",
+          "url": "https://www.kore.co.il"
+        },
+        {
+          "name": "המחדש",
+          "url": "https://hm-news.co.il"
+        },
+        {
+          "name": "JDN",
+          "url": "https://www.jdn.co.il"
+        }
+      ]
+    },
+    {
+      "id": "filters",
+      "name": "סינוני אינטרנט",
+      "sites": [
+        {
+          "name": "נטספארק",
+          "url": "https://www.netsparkmobile.com/"
+        },
+        {
+          "name": "רימון",
+          "url": "https://rimon.net.il/"
+        },
+        {
+          "name": "אתרוג",
+          "url": "https://etrog.net.il/"
+        },
+        {
+          "name": "נתיב - למחשב",
+          "url": "https://www.enativ.com/main-out"
+        },
+        {
+          "name": "נתיב מובייל",
+          "url": "https://nativcell.co.il/"
+        },
+        {
+          "name": "הדרן",
+          "url": "https://hadran.net/"
+        },
+        {
+          "name": "אפוד",
+          "url": "https://efod.co/"
+        },
+        {
+          "name": "עסקן",
+          "url": "https://askan.co.il/"
+        },
+        {
+          "name": "כשר פליי",
+          "url": "https://kosherplay.com/home1/"
+        },
+        {
+          "name": "iFilter",
+          "url": "https://ifilter.me/"
+        },
+        {
+          "name": "KosherNet סינון עצמאי בחינם",
+          "url": "https://koshernet.github.io/"
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "name": "אפליקציות גוגל",
+      "sites": [
+        {
+          "name": "גוגל תרגום",
+          "url": "https://translate.google.com"
+        }
+      ]
+    },
+    {
+      "id": "others",
+      "name": "שונות",
+      "sites": [
+        {
+          "name": "מפלגת נעם",
+          "url": "https://noam.org.il/"
+        },
+        {
+          "name": "מפלגת הציונות הדתית",
+          "url": "https://zionutdatit.org.il/"
+        },
+        {
+          "name": "ויקיטקסט",
+          "url": "https://he.wikisource.org/"
+        },
+        {
+          "name": "המכלול",
+          "url": "https://www.hamichlol.org.il/"
+        }
+      ]
+    }
+  ],
+  "hosts": [
+    {
+      "host": "18.224.129.23"
+    },
+    {
+      "host": "account.gov.il"
+    },
+    {
+      "host": "accounts.google.co.il"
+    },
+    {
+      "host": "accounts.google.com"
+    },
+    {
+      "host": "accounts.google.ps"
+    },
+    {
+      "host": "api.buya.co.il"
+    },
+    {
+      "host": "api.mapbox.com"
+    },
+    {
+      "host": "api.w.org"
+    },
+    {
+      "host": "apis.google.com"
+    },
+    {
+      "host": "apk.shnet.app"
+    },
+    {
+      "host": "app.shiftorganizer.com"
+    },
+    {
+      "host": "ashivered.github.io"
+    },
+    {
+      "host": "autozoom3125.pythonanywhere.com"
+    },
+    {
+      "host": "awswaf.com"
+    },
+    {
+      "host": "bankleumi.co.il"
+    },
+    {
+      "host": "besodh.com"
+    },
+    {
+      "host": "bm-roshpina.i-visual.co.il"
+    },
+    {
+      "host": "bneidavidmp3.media-line.co.il"
+    },
+    {
+      "host": "btl.gov.il"
+    },
+    {
+      "host": "bundler.wix-code.com"
+    },
+    {
+      "host": "calendar.google.com"
+    },
+    {
+      "host": "campaigns.causematch.com"
+    },
+    {
+      "host": "capi.moovit.com"
+    },
+    {
+      "host": "cardcom.solutions"
+    },
+    {
+      "host": "causematch.com"
+    },
+    {
+      "host": "challenges.cloudflare.com"
+    },
+    {
+      "host": "chat.coognitive.com"
+    },
+    {
+      "host": "chayey-olam.netlify.app"
+    },
+    {
+      "host": "chazonyehudi.org"
+    },
+    {
+      "host": "client-channel.google.com"
+    },
+    {
+      "host": "clients5.google.com"
+    },
+    {
+      "host": "clients6.google.com"
+    },
+    {
+      "host": "csp.withgoogle.com"
+    },
+    {
+      "host": "dafyomi.co.il"
+    },
+    {
+      "host": "docs.google.com"
+    },
+    {
+      "host": "drive.google.com"
+    },
+    {
+      "host": "dropbox.com"
+    },
+    {
+      "host": "dropboxusercontent.com"
+    },
+    {
+      "host": "e-services.clalit.co.il"
+    },
+    {
+      "host": "ecom.gov.il"
+    },
+    {
+      "host": "elector.b-elect.com"
+    },
+    {
+      "host": "facebook.net"
+    },
+    {
+      "host": "file.daf-yomi.com"
+    },
+    {
+      "host": "files.daf-yomi.com"
+    },
+    {
+      "host": "fonts.googleapis.com"
+    },
+    {
+      "host": "forms.gle"
+    },
+    {
+      "host": "forms.gov.il"
+    },
+    {
+      "host": "formtitan.com"
+    },
+    {
+      "host": "forum.netfree.link"
+    },
+    {
+      "host": "freeivr.co.il"
+    },
+    {
+      "host": "gds.google.com"
+    },
+    {
+      "host": "githubusercontent.com"
+    },
+    {
+      "host": "givechak.co.il"
+    },
+    {
+      "host": "google-analytics.com"
+    },
+    {
+      "host": "googleapis.com"
+    },
+    {
+      "host": "googlesyndication.com"
+    },
+    {
+      "host": "googletagmanager.com"
+    },
+    {
+      "host": "googleusercontent.com"
+    },
+    {
+      "host": "gstatic.com"
+    },
+    {
+      "host": "harav-barda.co.il"
+    },
+    {
+      "host": "hashefa.co.il"
+    },
+    {
+      "host": "hayeyolam.harhamor.co.il"
+    },
+    {
+      "host": "he.m.wikisource.org"
+    },
+    {
+      "host": "hook.integromat.com"
+    },
+    {
+      "host": "i3.ytimg.com"
+    },
+    {
+      "host": "icom.yaad.net"
+    },
+    {
+      "host": "identitytoolkit.googleapis.com"
+    },
+    {
+      "host": "iframe-custom-content.com"
+    },
+    {
+      "host": "ikarei-hashulchan.com"
+    },
+    {
+      "host": "info.michlala.edu"
+    },
+    {
+      "host": "jtechforums.org"
+    },
+    {
+      "host": "karev.net"
+    },
+    {
+      "host": "knplppanifknxamycjyn.supabase.co"
+    },
+    {
+      "host": "kolhashiurim.com"
+    },
+    {
+      "host": "lh3.google.com"
+    },
+    {
+      "host": "lobster-app-7v68d.ondigitalocean.app"
+    },
+    {
+      "host": "login.gov.il"
+    },
+    {
+      "host": "login.microsoftonline.com"
+    },
+    {
+      "host": "maccabi-dent.com"
+    },
+    {
+      "host": "mail-attachment.googleusercontent.com"
+    },
+    {
+      "host": "mail.google.com"
+    },
+    {
+      "host": "maxcdn.bootstrapcdn.com"
+    },
+    {
+      "host": "media-line.co.il"
+    },
+    {
+      "host": "meirtv.co.il"
+    },
+    {
+      "host": "michlala.edu"
+    },
+    {
+      "host": "moovitapp.com"
+    },
+    {
+      "host": "motid-1221.formtitan.com"
+    },
+    {
+      "host": "mp3.meirtv.co.il"
+    },
+    {
+      "host": "mto.mizrahi-tefahot.co.il"
+    },
+    {
+      "host": "myaccount.google.com"
+    },
+    {
+      "host": "myvisit.com"
+    },
+    {
+      "host": "neto.net.il"
+    },
+    {
+      "host": "noamparty.org.il"
+    },
+    {
+      "host": "nteiman.co.il"
+    },
+    {
+      "host": "online.michlala.edu"
+    },
+    {
+      "host": "online2.leumit.co.il"
+    },
+    {
+      "host": "otzar-haretz.co.il"
+    },
+    {
+      "host": "otzar.org"
+    },
+    {
+      "host": "panorama.wixapps.net"
+    },
+    {
+      "host": "parastorage.com"
+    },
+    {
+      "host": "paymeservice.com"
+    },
+    {
+      "host": "pelecard.biz"
+    },
+    {
+      "host": "plp.org.il"
+    },
+    {
+      "host": "pnimi.org.il"
+    },
+    {
+      "host": "postalfinance.co.il"
+    },
+    {
+      "host": "pythonanywhere.com"
+    },
+    {
+      "host": "rabinical-exams.co.il"
+    },
+    {
+      "host": "ravkavonline.co.il"
+    },
+    {
+      "host": "rishumon.net"
+    },
+    {
+      "host": "rmtkts.co"
+    },
+    {
+      "host": "send.magicode.me"
+    },
+    {
+      "host": "shiftorganizer.com"
+    },
+    {
+      "host": "smicha.co.il"
+    },
+    {
+      "host": "start.telebank.co.il"
+    },
+    {
+      "host": "static.wixstatic.com"
+    },
+    {
+      "host": "steinsaltz-center.org"
+    },
+    {
+      "host": "storage.googleapis.com"
+    },
+    {
+      "host": "strg.ykr.org.il"
+    },
+    {
+      "host": "telebank.co.il"
+    },
+    {
+      "host": "tic.il"
+    },
+    {
+      "host": "tic.li"
+    },
+    {
+      "host": "tickchack.co.il"
+    },
+    {
+      "host": "torahbase.org"
+    },
+    {
+      "host": "toraland.org.il"
+    },
+    {
+      "host": "tovzebateva.webdev.co.il"
+    },
+    {
+      "host": "translate.google.co.il"
+    },
+    {
+      "host": "tzurtech.auth0.com"
+    },
+    {
+      "host": "uh-salesforce.herokuapp.com"
+    },
+    {
+      "host": "utorah.org"
+    },
+    {
+      "host": "vimeo.com"
+    },
+    {
+      "host": "vimeocdn.com"
+    },
+    {
+      "host": "wikisource.org"
+    },
+    {
+      "host": "wix.com"
+    },
+    {
+      "host": "wixstatic.com"
+    },
+    {
+      "host": "wp.com"
+    },
+    {
+      "host": "www2.kolhalashon.com"
+    },
+    {
+      "host": "yaad.net"
+    },
+    {
+      "host": "yakobov-dev.co.il"
+    },
+    {
+      "host": "yga.co.il"
+    },
+    {
+      "host": "ykarei-hashulchan.com"
+    },
+    {
+      "host": "youtu.be"
+    },
+    {
+      "host": "youtube-nocookie.com"
+    },
+    {
+      "host": "youtube.com"
+    },
+    {
+      "host": "ypt.co.il"
+    },
+    {
+      "host": "zoom.us"
+    }
+  ]
+}

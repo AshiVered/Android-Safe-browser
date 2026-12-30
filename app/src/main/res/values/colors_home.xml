@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Copied 1:1 from the legacy HTML home page (SafeBrowserResources/index.html) -->
+    <color name="home_background">#E8EAF6</color>      <!-- body background-color -->
+    <color name="tile_background_normal">#FFFFFF</color>      <!-- .grid-item background-color -->
+    <color name="tile_background_pressed">#F3E5F5</color> <!-- .grid-item:hover background -->
+    <color name="tile_text_normal">#6A1B9A</color>            <!-- .grid-item color -->
+    <color name="tile_text_pressed">#4A148C</color>    <!-- .grid-item:hover color -->
+</resources>

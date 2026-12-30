@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same themes as before; named so that values-v35 can opt out of forced edge-to-edge -->
+    <style name="Theme.SafeBrowser" parent="Theme.Material3.Light" />
+    <style name="Theme.SafeBrowser.NoActionBar" parent="Theme.Material3.Light.NoActionBar" />
+
+    <!-- .grid-item: white, radius 12, strong shadow, no ripple (the web page had none) -->
+    <style name="Widget.SafeBrowser.Tile" parent="Widget.Material3.CardView.Elevated">
+        <item name="android:layout_margin">@dimen/tile_half_gap</item>
+        <item name="cardBackgroundColor">@color/tile_background</item>
+        <item name="cardCornerRadius">@dimen/tile_radius</item>
+        <item name="cardElevation">@dimen/tile_elevation</item>
+        <item name="rippleColor">@android:color/transparent</item>
+        <item name="android:stateListAnimator">@animator/tile_raise</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- color #6a1b9a; font-size 1em; font-weight 500; Roboto -->
+    <style name="TextAppearance.SafeBrowser.Tile" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">@color/tile_text</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Widget.SafeBrowser.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@color/tile_background</item>
+        <item name="itemIconTint">@color/bottom_nav_item</item>
+        <item name="itemTextColor">@color/bottom_nav_item</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.SafeBrowser.BottomNav.Indicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="android:elevation">@dimen/tile_elevation</item>
+    </style>
+
+    <style name="Widget.SafeBrowser.BottomNav.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/tile_background_pressed</item>
+    </style>
+</resources>

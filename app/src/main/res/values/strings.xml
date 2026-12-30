@@ -61,8 +61,23 @@
 
     <!-- App Info -->
     <string name="name_ver">Safe Browser version</string>
-    <string name="app_ver">5.0</string>
+    <string name="app_ver">6.0</string>
     <string name="contcat">Contact</string>
     <string name="contact_info">For contact, ideas, requests, donations etc.:\n ashivered.apps@gmail.com</string>
     <string name="app_info">"Safe Browser" is a filtered internet browser developed by Ashi Vered as an open-source project.\n\nThe app provides a safe browsing experience by filtering websites, granting access only to pre-approved domains.\n\nDevelopment is entirely voluntary, without ads, tracking, or commercial interests.\n\nSource code: https://github.com/AshiVered/Android-Safe-Browser\n\nContact: ashivered.apps@gmail.com</string>
+
+    <!-- Native home / navigation -->
+    <string name="home">Home</string>
+    <string name="search">Search</string>
+    <string name="search_hint">Search approved sites</string>
+    <string name="search_intro">Type a site name or category.</string>
+    <string name="search_no_results">No approved site matches \"%1$s\"</string>
+    <string name="clear">Clear</string>
+    <string name="tabs">Tabs</string>
+    <string name="new_tab">New tab</string>
+    <string name="close_tab">Close tab</string>
+    <string name="tabs_title">Open tabs (%1$d)</string>
+    <string name="home_tab_title">Home page</string>
+    <string name="max_tabs_reached">You can open up to %1$d tabs</string>
+    <string name="search_sites_header">Sites</string>
 </resources>
