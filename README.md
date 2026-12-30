@@ -11,26 +11,43 @@ It downloads content using the Phone's internal downloader.
 * ~Move to base on Mozzila GeckoView, no Android System WebView~ DONE!
 * ~Load url list&catgories list from server, for example with json.~ DONE!
 
-## Change default URL 
-Open `app/src/main/java/aiv/ashivered/safebrowser/MainActivity.java` 
+## Sites and categories (catalog.json)
+The home screen is native. Its categories and sites, and the whitelist, all come from one JSON file:
+`https://ashivered.github.io/SafeBrowserResources/catalog.json`
 
-and replace in line **111/112** with the URL for your website
-
-```java
-    private static final String URL_HOME             = "https://ashivered.github.io/SafeBrowserResources/index.html";
-    private static final String URL_HOME_NONEWS      = "https://ashivered.github.io/SafeBrowserResources/index_nonews.html";
-```
-the default URL will be loaded when you open the app.
-
-## Change URL of the Whitelist
-Open `app/src/main/java/aiv/ashivered/safebrowser/MainActivity.java` 
-
-and replace the URLs in line **109/110** with your URLs.
+To use your own file, change this line in `app/src/main/java/aiv/ashivered/safebrowser/MainActivity.java`:
 
 ```java
-    private static final String URL_WHITELIST_NEWS   = "https://ashivered.github.io/SafeBrowserResources/list_news.json";
-    private static final String URL_WHITELIST_NONEWS = "https://ashivered.github.io/SafeBrowserResources/list_nonews.json";
+    private static final String URL_CATALOG  = "https://ashivered.github.io/SafeBrowserResources/catalog.json";
 ```
+
+A copy is bundled in `app/src/main/assets/catalog.json` and used until the server answers (or when it can't be reached).
+The last downloaded version is cached, so the app also works offline. The source file is `server/catalog.json`.
+
+```json
+{
+  "schema": 1,
+  "categories": [
+    {
+      "id": "banks",
+      "name": "בנקים",
+      "sites": [
+        { "name": "לאומי", "url": "https://www.leumi.co.il/", "icon": "https://.../favicon.png" }
+      ]
+    },
+    { "id": "news", "name": "חדשות", "news": true, "sites": [] }
+  ],
+  "hosts": [
+    { "host": "example.org" },
+    { "host": "news.example.org", "news": true }
+  ]
+}
+```
+
+* Every site's host is allowed, including its subdomains (`www.` is ignored).
+* `hosts`: extra allowed hosts that have no tile on the home screen.
+* `"news": true` (on a category, site or host): hidden and blocked when "block news sites" is on.
+* `icon` is optional. Without it the tile shows the site's favicon from Google's favicon service.
 
 ## Donate me
 

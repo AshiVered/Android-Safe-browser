@@ -2,9 +2,14 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
     <item
-        android:id="@+id/menu_settings"
-        android:title="@string/title_activity_settings"
-        android:orderInCategory="100"
+        android:id="@+id/menu_tabs"
+        android:title="@string/tabs"
+        app:actionLayout="@layout/action_tabs"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/menu_new_tab"
+        android:title="@string/new_tab"
+        android:orderInCategory="50"
         app:showAsAction="never" />
     <item
         android:id="@+id/menu_feedback"

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Copied from the legacy HTML grid -->
+    <dimen name="grid_padding">20dp</dimen>     <!-- .grid-wrapper padding -->
+    <dimen name="tile_height">150dp</dimen>     <!-- grid-auto-rows -->
+    <dimen name="tile_radius">12dp</dimen>      <!-- border-radius -->
+    <dimen name="tile_half_gap">10dp</dimen> <!-- each tile gets half the gap on every side -->
+    <dimen name="tile_padding">20dp</dimen>     <!-- padding -->
+    <dimen name="tile_elevation">8dp</dimen>    <!-- box-shadow 0 8px 16px -->
+    <dimen name="tile_favicon">48dp</dimen>
+</resources>

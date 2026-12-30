@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- targetSdk 35 draws the app under the status bar, which covered the toolbar title.
+         This flag is ignored once targetSdk is 36: window insets must be handled by then. -->
+    <style name="Theme.SafeBrowser" parent="Theme.Material3.Light">
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+    <style name="Theme.SafeBrowser.NoActionBar" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- .grid-item:hover { box-shadow: 0 12px 24px } — the shadow deepens while pressed -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <objectAnimator android:duration="300" android:propertyName="translationZ"
+            android:valueTo="4dp" android:valueType="floatType" />
+    </item>
+    <item>
+        <objectAnimator android:duration="300" android:propertyName="translationZ"
+            android:valueTo="0dp" android:valueType="floatType" />
+    </item>
+</selector>
